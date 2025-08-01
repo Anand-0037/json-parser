@@ -2,6 +2,8 @@ import sys
 from pathlib import Path
 from .json_parser import parse_json_file
 
+import utils.transport
+import utils.session
 def run_all_tests():
     """
     Scans the 'tests' directory and runs validation on all valid/invalid JSON files.
