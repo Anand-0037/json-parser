@@ -23,7 +23,6 @@ share/python-wheels/
 MANIFEST
 
 # Virtual environments
-.env
 .venv/
 env/
 venv/
@@ -32,7 +31,6 @@ env.bak/
 venv.bak/
 
 # IDEs
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -56,3 +54,5 @@ htmlcov/
 .mypy_cache/
 .dmypy.json
 dmypy.json
+config.bat
+node_modules
