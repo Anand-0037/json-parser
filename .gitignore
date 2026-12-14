@@ -10,5 +10,3 @@ __pycache__/
 .python-version
 
 *.egg-info/
-config.bat
-node_modules
