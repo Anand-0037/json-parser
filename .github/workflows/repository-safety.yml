@@ -1,0 +1,9 @@
+name: repository-safety
+on: [push, pull_request]
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check repository entry points before install
+        run: python3 scripts/check_repository_safety.py
